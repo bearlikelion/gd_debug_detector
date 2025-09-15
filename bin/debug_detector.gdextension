@@ -1,0 +1,11 @@
+[configuration]
+entry_symbol = "debug_detector_library_init"
+
+[libraries]
+# --- Linux ---
+linux.debug.x86_64 = "res://bin/libdebug_detector.linux.debug.x86_64.so"
+linux.release.x86_64 = "res://bin/libdebug_detector.linux.release.x86_64.so"
+
+# --- Windows ---
+windows.debug.x86_64 = "res://bin/debug_detector.windows.debug.x86_64.dll"
+windows.release.x86_64 = "res://bin/debug_detector.windows.release.x86_64.dll"
